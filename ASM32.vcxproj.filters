@@ -18,22 +18,11 @@
     <Library Include="msvcrt.lib" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ASM32MAIN.c">
+    <ClCompile Include="oasm.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="ASM32.ASM">
-      <Filter>源文件</Filter>
-    </MASM>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="OASM.ASM">
-      <Filter>源文件</Filter>
-    </None>
-    <None Include="OASM.ASM.BAK">
-      <Filter>源文件</Filter>
-    </None>
     <None Include="OASM.HEX">
       <Filter>源文件</Filter>
     </None>

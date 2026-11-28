@@ -29,26 +29,26 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
@@ -197,82 +197,11 @@
     <Library Include="msvcrt.lib" />
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="ASM32.ASM">
-      <GenerateDebugInformation Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</GenerateDebugInformation>
-      <GenerateDebugInformation Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</GenerateDebugInformation>
-      <GenerateDebugInformation Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateDebugInformation>
-      <GenerateDebugInformation Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateDebugInformation>
-      <FileType>Document</FileType>
-      <EnableMASM51Compatibility Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</EnableMASM51Compatibility>
-      <EnableMASM51Compatibility Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</EnableMASM51Compatibility>
-      <EnableMASM51Compatibility Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</EnableMASM51Compatibility>
-      <EnableMASM51Compatibility Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</EnableMASM51Compatibility>
-      <GeneratePreprocessedSourceListing Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-      </GeneratePreprocessedSourceListing>
-      <ListAllAvailableInformation Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-      </ListAllAvailableInformation>
-      <AddFirstPassListing Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-      </AddFirstPassListing>
-      <EnableAssemblyGeneratedCodeListing Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-      </EnableAssemblyGeneratedCodeListing>
-      <EnableFalseConditionalsInListing Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-      </EnableFalseConditionalsInListing>
-      <AssembledCodeListingFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-      </AssembledCodeListingFile>
-      <GeneratePreprocessedSourceListing Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-      </GeneratePreprocessedSourceListing>
-      <ListAllAvailableInformation Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-      </ListAllAvailableInformation>
-      <AddFirstPassListing Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-      </AddFirstPassListing>
-      <EnableAssemblyGeneratedCodeListing Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-      </EnableAssemblyGeneratedCodeListing>
-      <EnableFalseConditionalsInListing Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-      </EnableFalseConditionalsInListing>
-      <AssembledCodeListingFile Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-      </AssembledCodeListingFile>
-      <GeneratePreprocessedSourceListing Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-      </GeneratePreprocessedSourceListing>
-      <ListAllAvailableInformation Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-      </ListAllAvailableInformation>
-      <AddFirstPassListing Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-      </AddFirstPassListing>
-      <EnableAssemblyGeneratedCodeListing Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-      </EnableAssemblyGeneratedCodeListing>
-      <EnableFalseConditionalsInListing Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-      </EnableFalseConditionalsInListing>
-      <AssembledCodeListingFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-      </AssembledCodeListingFile>
-      <GeneratePreprocessedSourceListing Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-      </GeneratePreprocessedSourceListing>
-      <ListAllAvailableInformation Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-      </ListAllAvailableInformation>
-      <AddFirstPassListing Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-      </AddFirstPassListing>
-      <EnableAssemblyGeneratedCodeListing Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-      </EnableAssemblyGeneratedCodeListing>
-      <EnableFalseConditionalsInListing Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-      </EnableFalseConditionalsInListing>
-      <AssembledCodeListingFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-      </AssembledCodeListingFile>
-      <MakeAllSymbolsPublic Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</MakeAllSymbolsPublic>
-      <MakeAllSymbolsPublic Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</MakeAllSymbolsPublic>
-      <MakeAllSymbolsPublic Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</MakeAllSymbolsPublic>
-      <MakeAllSymbolsPublic Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</MakeAllSymbolsPublic>
-      <ErrorReporting Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">3</ErrorReporting>
-      <ErrorReporting Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">3</ErrorReporting>
-      <ErrorReporting Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">3</ErrorReporting>
-      <ErrorReporting Condition="'$(Configuration)|$(Platform)'=='Release|x64'">3</ErrorReporting>
-    </MASM>
-    <None Include="OASM.ASM">
-      <FileType>Document</FileType>
-    </None>
-    <None Include="OASM.ASM.BAK" />
     <None Include="OASM.HEX" />
     <None Include="OASM.LST" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ASM32MAIN.c" />
+    <ClCompile Include="oasm.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

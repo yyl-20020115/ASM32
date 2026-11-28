@@ -2164,7 +2164,7 @@ GRP7 PROC
    MOV   AL,DH
    OR AL,DL
    JNZ   ACCJ
-   XCHG  EDX,EBX
+   XCHG  EDX,EBX                                                                                                                                 
    MOV   EBX,[_DATA_]
    MOV   AL,BL
    CBW

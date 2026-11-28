@@ -4,7 +4,6 @@ internal class Program
 {
     static void Main(string[] args)
     {
-        List<string> lines = [];
         using var reader = new StreamReader("ASM244.ASM");
         using var writer = new StreamWriter("ASM244D.ASM");
         string? line;
